@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>informativo (IAS)</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVEGACION Y TITULO-->
+    <header>
+      <nav id="menu-principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-el-ias.html">Sobre el IAS</a></li>
+          <li><a href="funciones.html">Funciones</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <h1>IAS - Instituto de Asistencia Social</h1>
+      <img
+        src="assets/img/channels4_profile.jpg"
+        alt="Logo del Instituto de Asistencia Social"
+      />
+      <h2>Organismo de Control de Juegos de Azar - Formosa</h2>
+    </header>
+    <br />
+    <br />
+    <!-- CONTENIDO -->
+    <div class="contenedor">
+      <main>
+        <h2>Contacto</h2>
+
+        <section>
+          <ul>
+            <!-- DIRECCION CON ADDRES -->
+            <h3>Dirección</h3>
+            <li>
+              <address>
+                <a
+                  href="https://www.google.com/maps/place/Instituto+de+Asistencia+Social/@-26.1824476,-58.1675251,17z/data=!3m1!4b1!4m6!3m5!1s0x945ca5dd94bf8b9f:0xc46100b79e1161f8!8m2!3d-26.1824524!4d-58.1649502!16s%2Fg%2F1v420k3f?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D"
+                  >Av. 25 de Mayo 098,Formosa-Argentina</a
+                >
+              </address>
+            </li>
+            <br />
+            <br />
+
+            <!-- TELEFONO -->
+
+            <h3>Teléfonos</h3>
+            <li>(3704) 456789</li>
+            <li>(3704) 456790</li>
+            <br />
+            <br />
+
+            <!-- CORREOS -->
+
+            <h3>Correos electrónicos</h3>
+            <li><a href="mailto:info@ias.gob.ar">info@ias.gob.ar</a></li>
+            <li>
+              <a href="mailto:consultas@iasformosa.gob.ar"
+                >consultas@iasformosa.gob.ar</a
+              >
+            </li>
+            <br />
+            <br />
+          </ul>
+        </section>
+
+        <h3>Formulario de consultas</h3>
+
+        <form action="#" method="post" id="formulario-contacto">
+          <fieldset>
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              id="nombre"
+              placeholder="Ingrese su Nombre"
+              required
+            />
+            <br />
+            <br />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Ingrese su correo electrónico"
+              required
+            />
+            <br />
+            <br />
+
+            <label for="telefono">Teléfono</label>
+            <input
+              type="tel"
+              id="telefono"
+              placeholder="Ingrese su número de teléfono"
+            />
+            <br />
+            <br />
+
+            <label for="motivoconsulta">Motivo de consulta</label>
+            <select required>
+              <option disabled selected>Seleccione una opción</option>
+              <option>Consulta</option>
+              <option>Reclamo</option>
+              <option>Sugerencia</option>
+            </select>
+            <br />
+            <br />
+
+            <label for="mensaje">Mensaje</label>
+            <textarea placeholder="Escriba su mensaje" required></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+            <button type="reset" class="btn-cancelar">Cancelar</button>
+          </fieldset>
+        </form>
+        <br />
+        <br />
+
+        <details>
+          <br />
+          <summary>Horarios de atención extendidos</summary>
+          <p>Lunes a viernes de 08:00 a 18:00</p>
+        </details>
+      </main>
+    </div>
+    <!-- PIE DE PAGINA -->
+
+    <footer>
+      &copy;Instituto de Asistencia Social - IAS
+      <p>2026</p>
+    </footer>
+  </body>
+</html>
