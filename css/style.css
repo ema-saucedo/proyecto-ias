@@ -65,6 +65,7 @@ th {
   border: 1px solid black;
   padding: 10px;
 }
+
 /* SELECTOR DE CLASE */
 
 .container {
@@ -94,6 +95,18 @@ th {
   margin: 0 auto;
 }
 
+.funcionesIAS{
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.grupo-control{
+  display: flex;
+  flex-wrap: wrap;
+  flex: 45%;
+}
+
 /* SELECTOR DE ID */
 
 #menu-principal {
@@ -103,12 +116,28 @@ th {
   font-weight: bold;
 }
 
-#formulario-contacto {
-  border: 1px solid black;
-  border-radius: 5px;
-  padding: 10px;
-  width: 60%;
+#formulario-contacto fieldset{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
 }
+
+
+#formulario-contacto label{
+  width: 100%;
+}
+
+#formulario-contacto input,
+#formulario-contacto select {
+  width: 100%;
+}
+
+#formulario-contacto textarea, 
+#formulario-contacto button {
+  width: 100%;
+}
+
+
 
 /* SELECTOR DE ATRIBUTO */
 
@@ -128,6 +157,7 @@ nav ul {
   display: flex;
   justify-content: space-around;
 }
+
 
 
 footer p {

@@ -32,7 +32,7 @@
         <main>
           <h2>Contacto</h2>
 
-          <section>
+          <section class="contactos">
             <ul>
               <!-- DIRECCION CON ADDRES -->
               <h3>Dirección</h3>
@@ -73,6 +73,7 @@
 
           <form action="#" method="post" id="formulario-contacto">
             <fieldset>
+              <div class="grupo-control">
               <label for="nombre">Nombre</label>
               <input
                 type="text"
@@ -80,9 +81,9 @@
                 placeholder="Ingrese su Nombre"
                 required
               />
-              <br />
-              <br />
+              </div>
 
+              <div class="grupo-control">
               <label for="email">Email</label>
               <input
                 type="email"
@@ -90,18 +91,18 @@
                 placeholder="Ingrese su correo electrónico"
                 required
               />
-              <br />
-              <br />
-
+              </div>
+              
+              <div class="grupo-control">
               <label for="telefono">Teléfono</label>
               <input
                 type="tel"
                 id="telefono"
                 placeholder="Ingrese su número de teléfono"
               />
-              <br />
-              <br />
+             </div>
 
+             <div class="grupo-control">
               <label for="motivoconsulta">Motivo de consulta</label>
               <select required>
                 <option disabled selected>Seleccione una opción</option>
@@ -109,8 +110,8 @@
                 <option>Reclamo</option>
                 <option>Sugerencia</option>
               </select>
-              <br />
-              <br />
+              </div>
+            
 
               <label for="mensaje">Mensaje</label>
               <textarea placeholder="Escriba su mensaje" required></textarea>
