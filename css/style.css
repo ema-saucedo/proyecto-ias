@@ -43,6 +43,12 @@ a[href="mailto:consultas@iasformosa.gob.ar"] {
 a[href="https://www.google.com/maps/place/Instituto+de+Asistencia+Social/@-26.1824476,-58.1675251,17z/data=!3m1!4b1!4m6!3m5!1s0x945ca5dd94bf8b9f:0xc46100b79e1161f8!8m2!3d-26.1824524!4d-58.1649502!16s%2Fg%2F1v420k3f?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D"] {
   color: black;
 }
+
+/* Flexbox para el footer
+- display: flex activa el modo flexbox
+- flex-direction: column organiza los elementos en forma vertical
+- align-items: center centra el contenido horizontalmente */
+
 footer {
   display: flex;
   flex-direction: column;
@@ -69,6 +75,11 @@ th {
 }
 
 /* SELECTOR DE CLASE */
+
+/* Grid para el layout general de la página
+- display: grid activa el modo grid
+- grid-template-rows define las filas (header, nav, contenido y footer)
+- min-height: 100vh hace que la página ocupe toda la altura de la ventana */
 
 .container {
   display: grid;
@@ -97,13 +108,23 @@ th {
   margin: 0 auto;
 }
 
-.funcionesIAS{
+/* Grid para la lista de funciones del IAS
+- display: grid activa el modo grid
+- grid-template-columns: 1fr 1fr crea 2 columnas iguales
+- gap: 20px agrega espacio entre los elementos */
+
+.funcionesIAS {
   display: grid;
   gap: 20px;
   grid-template-columns: 1fr 1fr;
 }
 
-.grupo-control{
+/* Flexbox para agrupar controles
+- display: flex activa el modo flexbox
+- flex-wrap: wrap permite organizar elementos en varias filas
+- flex: 45% define el tamaño aproximado del elemento dentro del contenedor */
+
+.grupo-control {
   display: flex;
   flex-wrap: wrap;
   flex: 45%;
@@ -118,14 +139,18 @@ th {
   font-weight: bold;
 }
 
-#formulario-contacto fieldset{
+/* Flexbox para el formulario de contacto
+- display: flex activa el modo flexbox
+- flex-wrap: wrap permite que los elementos pasen a la siguiente línea
+- gap: 15px agrega espacio entre los campos */
+
+#formulario-contacto fieldset {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
 }
 
-
-#formulario-contacto label{
+#formulario-contacto label {
   width: 100%;
 }
 
@@ -134,12 +159,10 @@ th {
   width: 100%;
 }
 
-#formulario-contacto textarea, 
+#formulario-contacto textarea,
 #formulario-contacto button {
   width: 100%;
 }
-
-
 
 /* SELECTOR DE ATRIBUTO */
 
@@ -154,12 +177,16 @@ input[type="tel"] {
 
 /* SELECTOR DESCENDIENTE */
 
+/* Flexbox para el menú de navegación
+- display: flex activa el modo flexbox
+- justify-content: space-around distribuye los elementos con espacio alrededor
+- list-style-type: none elimina los puntos de la lista */
+
 nav ul {
   list-style-type: none;
   display: flex;
   justify-content: space-around;
 }
-
 
 /* PSEUDOCLASES */
 
